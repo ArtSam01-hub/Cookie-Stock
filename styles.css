@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.container {
+    min-height: 100vh;
+}
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.ingredients-list {
+    display: grid;
+    gap: 10px;
+}
+
+.ingredient-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
+.summary-item {
+    text-align: center;
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.supermarket-grid {
+    display: grid;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.supermarket-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.no-data {
+    text-align: center;
+    color: gray;
+}
+.form-group {
+    text-align: center;
+    color: white;
+}
+#supermarketContainer {
+    margin-top: 20px;
+}
+html, body {
+    height: auto;
+}

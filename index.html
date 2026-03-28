@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ingredientes para Galletas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <h1>🍪 Calculadora de Galletas PRO</h1>
+        <p>Calcula costos reales y compara supermercados</p>
+    </header>
+
+    <!-- RECETAS -->
+    <div class="card">
+        <h2>Variedades de Galletas</h2>
+        <div id="recipeSelector"></div>
+    </div>
+
+    <!-- INGREDIENTES -->
+    <div class="main-content">
+        <div class="card">
+            <h2>Ingredientes</h2>
+            <div id="ingredientsList"></div>
+        </div>
+
+        <div class="card">
+            <h2>Resumen</h2>
+            <div id="summary"></div>
+        </div>
+    </div>
+
+    <!-- SUPERMERCADOS -->
+    <div class="card">
+        <h2>Supermercados</h2>
+
+        <div class="form-group">
+            <label><input type="checkbox" value="jumbo" checked> Jumbo</label>
+            <label><input type="checkbox" value="lider" checked> Líder</label>
+            <label><input type="checkbox" value="santa" checked> Santa Isabel</label>
+        </div>
+
+        <div id="supermarketContainer" class="supermarket-grid"></div>
+    </div>
+
+</div>
+
+<script src="galleta.js"></script>
+</body>
+</html>
